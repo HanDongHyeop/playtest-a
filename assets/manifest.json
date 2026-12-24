@@ -1,4 +1,10 @@
 {
+"ham_chip": {
+"file": "char/ham_chip.glb"
+},
+"ham_frog": {
+"file": "char/ham_frog.glb"
+},
 "hamster": {
 "file": "char/hamster.glb"
 },
@@ -764,6 +770,15 @@
 "ic_h_straw": {
 "file": "ui/ic_h_straw.webp"
 },
+"ic_ham": {
+"file": "ui/ic_ham.webp"
+},
+"ic_ham_chip": {
+"file": "ui/ic_ham_chip.webp"
+},
+"ic_ham_frog": {
+"file": "ui/ic_ham_frog.webp"
+},
 "ic_horse": {
 "file": "ui/ic_horse.webp"
 },
@@ -1015,6 +1030,12 @@
 },
 "ui_node_off": {
 "file": "ui/ui_node_off.webp"
+},
+"ui_pack_chip": {
+"file": "ui/ui_pack_chip.webp"
+},
+"ui_pack_frog": {
+"file": "ui/ui_pack_frog.webp"
 },
 "ui_pack_noads": {
 "file": "ui/ui_pack_noads.webp"
