@@ -950,6 +950,9 @@
 "ui_cheek": {
 "file": "ui/ui_cheek.webp"
 },
+"ui_door": {
+"file": "ui/ui_door.webp"
+},
 "ui_dust": {
 "file": "ui/ui_dust.webp"
 },
@@ -1070,6 +1073,9 @@
 "ui_pill": {
 "file": "ui/ui_pill.webp"
 },
+"ui_point": {
+"file": "ui/ui_point.webp"
+},
 "ui_ribbon": {
 "file": "ui/ui_ribbon.webp"
 },
@@ -1087,6 +1093,24 @@
 },
 "ui_star_on": {
 "file": "ui/ui_star_on.webp"
+},
+"ui_tease_beach": {
+"file": "ui/ui_tease_beach.webp"
+},
+"ui_tease_books": {
+"file": "ui/ui_tease_books.webp"
+},
+"ui_tease_kitchen": {
+"file": "ui/ui_tease_kitchen.webp"
+},
+"ui_tease_laundry": {
+"file": "ui/ui_tease_laundry.webp"
+},
+"ui_tease_movers": {
+"file": "ui/ui_tease_movers.webp"
+},
+"ui_tease_nursery": {
+"file": "ui/ui_tease_nursery.webp"
 },
 "ui_title_bg": {
 "file": "ui/ui_title_bg.webp"
