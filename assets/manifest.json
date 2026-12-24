@@ -446,8 +446,29 @@
 "fridge": {
 "file": "things/fridge.glb"
 },
+"gbroc": {
+"file": "things/gbroc.glb"
+},
+"gbunny": {
+"file": "things/gbunny.glb"
+},
+"gcup": {
+"file": "things/gcup.glb"
+},
+"gduck": {
+"file": "things/gduck.glb"
+},
+"gpot": {
+"file": "things/gpot.glb"
+},
 "greenbook": {
 "file": "things/greenbook.glb"
+},
+"gshell": {
+"file": "things/gshell.glb"
+},
+"gsock": {
+"file": "things/gsock.glb"
 },
 "horse": {
 "file": "things/horse.glb"
