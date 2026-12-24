@@ -1,0 +1,908 @@
+{
+"hamster": {
+"file": "char/hamster.glb"
+},
+"d_boxhouse": {
+"file": "deco/d_boxhouse.glb"
+},
+"d_bubble": {
+"file": "deco/d_bubble.glb"
+},
+"d_cake": {
+"file": "deco/d_cake.glb"
+},
+"d_car": {
+"file": "deco/d_car.glb"
+},
+"d_clock": {
+"file": "deco/d_clock.glb"
+},
+"d_duckking": {
+"file": "deco/d_duckking.glb"
+},
+"d_floorlamp": {
+"file": "deco/d_floorlamp.glb"
+},
+"d_frame": {
+"file": "deco/d_frame.glb"
+},
+"d_garland": {
+"file": "deco/d_garland.glb"
+},
+"d_garlic": {
+"file": "deco/d_garlic.glb"
+},
+"d_glasses": {
+"file": "deco/d_glasses.glb"
+},
+"d_globe": {
+"file": "deco/d_globe.glb"
+},
+"d_horse": {
+"file": "deco/d_horse.glb"
+},
+"d_jam": {
+"file": "deco/d_jam.glb"
+},
+"d_map": {
+"file": "deco/d_map.glb"
+},
+"d_minisofa": {
+"file": "deco/d_minisofa.glb"
+},
+"d_mirror": {
+"file": "deco/d_mirror.glb"
+},
+"d_mobile": {
+"file": "deco/d_mobile.glb"
+},
+"d_moon": {
+"file": "deco/d_moon.glb"
+},
+"d_pans": {
+"file": "deco/d_pans.glb"
+},
+"d_pillowfort": {
+"file": "deco/d_pillowfort.glb"
+},
+"d_poster": {
+"file": "deco/d_poster.glb"
+},
+"d_radio": {
+"file": "deco/d_radio.glb"
+},
+"d_rug": {
+"file": "deco/d_rug.glb"
+},
+"d_shelf": {
+"file": "deco/d_shelf.glb"
+},
+"d_stove": {
+"file": "deco/d_stove.glb"
+},
+"d_teaset": {
+"file": "deco/d_teaset.glb"
+},
+"d_train": {
+"file": "deco/d_train.glb"
+},
+"d_trophy": {
+"file": "deco/d_trophy.glb"
+},
+"d_tub": {
+"file": "deco/d_tub.glb"
+},
+"h_acorn": {
+"file": "hats/h_acorn.glb"
+},
+"h_beanie": {
+"file": "hats/h_beanie.glb"
+},
+"h_bow": {
+"file": "hats/h_bow.glb"
+},
+"h_chef": {
+"file": "hats/h_chef.glb"
+},
+"h_crown": {
+"file": "hats/h_crown.glb"
+},
+"h_helmet": {
+"file": "hats/h_helmet.glb"
+},
+"h_nightcap": {
+"file": "hats/h_nightcap.glb"
+},
+"h_shower": {
+"file": "hats/h_shower.glb"
+},
+"h_straw": {
+"file": "hats/h_straw.glb"
+},
+"basket": {
+"file": "places/basket.glb"
+},
+"bathtub": {
+"file": "places/bathtub.glb"
+},
+"bed": {
+"file": "places/bed.glb"
+},
+"bookcase": {
+"file": "places/bookcase.glb"
+},
+"breadbasket": {
+"file": "places/breadbasket.glb"
+},
+"brickcart": {
+"file": "places/brickcart.glb"
+},
+"clothesline": {
+"file": "places/clothesline.glb"
+},
+"crib": {
+"file": "places/crib.glb"
+},
+"den_shell": {
+"file": "places/den_shell.glb"
+},
+"freezer": {
+"file": "places/freezer.glb"
+},
+"gap": {
+"file": "places/gap.glb"
+},
+"gardencart": {
+"file": "places/gardencart.glb"
+},
+"longshelf": {
+"file": "places/longshelf.glb"
+},
+"mailbox": {
+"file": "places/mailbox.glb"
+},
+"minitruck": {
+"file": "places/minitruck.glb"
+},
+"pad": {
+"file": "places/pad.glb"
+},
+"pad_in": {
+"file": "places/pad_in.glb"
+},
+"rattlebox": {
+"file": "places/rattlebox.glb"
+},
+"room": {
+"file": "places/room.glb"
+},
+"room_books": {
+"file": "places/room_books.webp"
+},
+"room_home": {
+"file": "places/room_home.webp"
+},
+"room_kitchen": {
+"file": "places/room_kitchen.webp"
+},
+"room_laundry": {
+"file": "places/room_laundry.webp"
+},
+"room_movers": {
+"file": "places/room_movers.webp"
+},
+"room_nursery": {
+"file": "places/room_nursery.webp"
+},
+"rugspot": {
+"file": "places/rugspot.glb"
+},
+"shoerack": {
+"file": "places/shoerack.glb"
+},
+"sink": {
+"file": "places/sink.glb"
+},
+"stable": {
+"file": "places/stable.glb"
+},
+"teatray": {
+"file": "places/teatray.glb"
+},
+"toybox": {
+"file": "places/toybox.glb"
+},
+"truck": {
+"file": "places/truck.glb"
+},
+"tx_window": {
+"file": "places/tx_window.webp"
+},
+"vegcrate": {
+"file": "places/vegcrate.glb"
+},
+"wall": {
+"file": "places/wall.glb"
+},
+"wardrobe": {
+"file": "places/wardrobe.glb"
+},
+"barrel": {
+"file": "props/barrel.glb"
+},
+"bookpile": {
+"file": "props/bookpile.glb"
+},
+"cartonstack": {
+"file": "props/cartonstack.glb"
+},
+"cone": {
+"file": "props/cone.glb"
+},
+"decor_books": {
+"file": "props/decor_books.glb"
+},
+"decor_home": {
+"file": "props/decor_home.glb"
+},
+"decor_kitchen": {
+"file": "props/decor_kitchen.glb"
+},
+"decor_laundry": {
+"file": "props/decor_laundry.glb"
+},
+"decor_movers": {
+"file": "props/decor_movers.glb"
+},
+"decor_nursery": {
+"file": "props/decor_nursery.glb"
+},
+"dresser": {
+"file": "props/dresser.glb"
+},
+"giraffe": {
+"file": "props/giraffe.glb"
+},
+"handtruck": {
+"file": "props/handtruck.glb"
+},
+"ironboard": {
+"file": "props/ironboard.glb"
+},
+"kitchentable": {
+"file": "props/kitchentable.glb"
+},
+"ladder": {
+"file": "props/ladder.glb"
+},
+"lamp": {
+"file": "props/lamp.glb"
+},
+"plant": {
+"file": "props/plant.glb"
+},
+"readingdesk": {
+"file": "props/readingdesk.glb"
+},
+"slide": {
+"file": "props/slide.glb"
+},
+"soapstack": {
+"file": "props/soapstack.glb"
+},
+"stove": {
+"file": "props/stove.glb"
+},
+"tent": {
+"file": "props/tent.glb"
+},
+"washmachine": {
+"file": "props/washmachine.glb"
+},
+"biggulp": {
+"file": "snd/biggulp.wav"
+},
+"bigsuck": {
+"file": "snd/bigsuck.wav"
+},
+"drip": {
+"file": "snd/drip.wav"
+},
+"gulp": {
+"file": "snd/gulp.wav"
+},
+"m_busy": {
+"file": "snd/m_busy.mp3"
+},
+"m_cozy": {
+"file": "snd/m_cozy.mp3"
+},
+"m_den": {
+"file": "snd/m_den.mp3"
+},
+"mal": {
+"file": "snd/mal.wav"
+},
+"nope": {
+"file": "snd/nope.wav"
+},
+"pop": {
+"file": "snd/pop.wav"
+},
+"put": {
+"file": "snd/put.wav"
+},
+"seed": {
+"file": "snd/seed.wav"
+},
+"spit": {
+"file": "snd/spit.wav"
+},
+"squeak": {
+"file": "snd/squeak.wav"
+},
+"step": {
+"file": "snd/step.wav"
+},
+"suck": {
+"file": "snd/suck.wav"
+},
+"tap": {
+"file": "snd/tap.wav"
+},
+"thud": {
+"file": "snd/thud.wav"
+},
+"whoosh": {
+"file": "snd/whoosh.wav"
+},
+"ball": {
+"file": "things/ball.glb"
+},
+"bigbox": {
+"file": "things/bigbox.glb"
+},
+"bigbrick": {
+"file": "things/bigbrick.glb"
+},
+"blanket": {
+"file": "things/blanket.glb"
+},
+"block": {
+"file": "things/block.glb"
+},
+"bluebook": {
+"file": "things/bluebook.glb"
+},
+"book": {
+"file": "things/book.glb"
+},
+"box": {
+"file": "things/box.glb"
+},
+"bread": {
+"file": "things/bread.glb"
+},
+"broccoli": {
+"file": "things/broccoli.glb"
+},
+"bunny": {
+"file": "things/bunny.glb"
+},
+"cabbage": {
+"file": "things/cabbage.glb"
+},
+"car": {
+"file": "things/car.glb"
+},
+"chair": {
+"file": "things/chair.glb"
+},
+"duck": {
+"file": "things/duck.glb"
+},
+"fridge": {
+"file": "things/fridge.glb"
+},
+"greenbook": {
+"file": "things/greenbook.glb"
+},
+"horse": {
+"file": "things/horse.glb"
+},
+"ice": {
+"file": "things/ice.glb"
+},
+"letter": {
+"file": "things/letter.glb"
+},
+"pan": {
+"file": "things/pan.glb"
+},
+"pillow": {
+"file": "things/pillow.glb"
+},
+"plantpot": {
+"file": "things/plantpot.glb"
+},
+"plate": {
+"file": "things/plate.glb"
+},
+"rattle": {
+"file": "things/rattle.glb"
+},
+"redbook": {
+"file": "things/redbook.glb"
+},
+"shirt": {
+"file": "things/shirt.glb"
+},
+"shoe": {
+"file": "things/shoe.glb"
+},
+"sock": {
+"file": "things/sock.glb"
+},
+"sofa": {
+"file": "things/sofa.glb"
+},
+"teacup": {
+"file": "things/teacup.glb"
+},
+"towel": {
+"file": "things/towel.glb"
+},
+"washer": {
+"file": "things/washer.glb"
+},
+"c_check": {
+"file": "ui/c_check.webp"
+},
+"c_dot": {
+"file": "ui/c_dot.webp"
+},
+"c_flower": {
+"file": "ui/c_flower.webp"
+},
+"c_heart": {
+"file": "ui/c_heart.webp"
+},
+"c_star": {
+"file": "ui/c_star.webp"
+},
+"fx_kit": {
+"file": "ui/fx_kit.glb"
+},
+"ic_ball": {
+"file": "ui/ic_ball.webp"
+},
+"ic_basket": {
+"file": "ui/ic_basket.webp"
+},
+"ic_bathtub": {
+"file": "ui/ic_bathtub.webp"
+},
+"ic_bed": {
+"file": "ui/ic_bed.webp"
+},
+"ic_bigbox": {
+"file": "ui/ic_bigbox.webp"
+},
+"ic_bigbrick": {
+"file": "ui/ic_bigbrick.webp"
+},
+"ic_blanket": {
+"file": "ui/ic_blanket.webp"
+},
+"ic_block": {
+"file": "ui/ic_block.webp"
+},
+"ic_bluebook": {
+"file": "ui/ic_bluebook.webp"
+},
+"ic_book": {
+"file": "ui/ic_book.webp"
+},
+"ic_bookcase": {
+"file": "ui/ic_bookcase.webp"
+},
+"ic_box": {
+"file": "ui/ic_box.webp"
+},
+"ic_bread": {
+"file": "ui/ic_bread.webp"
+},
+"ic_breadbasket": {
+"file": "ui/ic_breadbasket.webp"
+},
+"ic_brickcart": {
+"file": "ui/ic_brickcart.webp"
+},
+"ic_broccoli": {
+"file": "ui/ic_broccoli.webp"
+},
+"ic_bunny": {
+"file": "ui/ic_bunny.webp"
+},
+"ic_cabbage": {
+"file": "ui/ic_cabbage.webp"
+},
+"ic_car": {
+"file": "ui/ic_car.webp"
+},
+"ic_chair": {
+"file": "ui/ic_chair.webp"
+},
+"ic_clothesline": {
+"file": "ui/ic_clothesline.webp"
+},
+"ic_crib": {
+"file": "ui/ic_crib.webp"
+},
+"ic_duck": {
+"file": "ui/ic_duck.webp"
+},
+"ic_freezer": {
+"file": "ui/ic_freezer.webp"
+},
+"ic_fridge": {
+"file": "ui/ic_fridge.webp"
+},
+"ic_gardencart": {
+"file": "ui/ic_gardencart.webp"
+},
+"ic_greenbook": {
+"file": "ui/ic_greenbook.webp"
+},
+"ic_horse": {
+"file": "ui/ic_horse.webp"
+},
+"ic_ice": {
+"file": "ui/ic_ice.webp"
+},
+"ic_letter": {
+"file": "ui/ic_letter.webp"
+},
+"ic_longshelf": {
+"file": "ui/ic_longshelf.webp"
+},
+"ic_mailbox": {
+"file": "ui/ic_mailbox.webp"
+},
+"ic_minitruck": {
+"file": "ui/ic_minitruck.webp"
+},
+"ic_pan": {
+"file": "ui/ic_pan.webp"
+},
+"ic_pillow": {
+"file": "ui/ic_pillow.webp"
+},
+"ic_plantpot": {
+"file": "ui/ic_plantpot.webp"
+},
+"ic_plate": {
+"file": "ui/ic_plate.webp"
+},
+"ic_rattle": {
+"file": "ui/ic_rattle.webp"
+},
+"ic_rattlebox": {
+"file": "ui/ic_rattlebox.webp"
+},
+"ic_redbook": {
+"file": "ui/ic_redbook.webp"
+},
+"ic_rugspot": {
+"file": "ui/ic_rugspot.webp"
+},
+"ic_shirt": {
+"file": "ui/ic_shirt.webp"
+},
+"ic_shoe": {
+"file": "ui/ic_shoe.webp"
+},
+"ic_shoerack": {
+"file": "ui/ic_shoerack.webp"
+},
+"ic_sink": {
+"file": "ui/ic_sink.webp"
+},
+"ic_sock": {
+"file": "ui/ic_sock.webp"
+},
+"ic_sofa": {
+"file": "ui/ic_sofa.webp"
+},
+"ic_stable": {
+"file": "ui/ic_stable.webp"
+},
+"ic_teacup": {
+"file": "ui/ic_teacup.webp"
+},
+"ic_teatray": {
+"file": "ui/ic_teatray.webp"
+},
+"ic_towel": {
+"file": "ui/ic_towel.webp"
+},
+"ic_toybox": {
+"file": "ui/ic_toybox.webp"
+},
+"ic_truck": {
+"file": "ui/ic_truck.webp"
+},
+"ic_vegcrate": {
+"file": "ui/ic_vegcrate.webp"
+},
+"ic_wardrobe": {
+"file": "ui/ic_wardrobe.webp"
+},
+"ic_washer": {
+"file": "ui/ic_washer.webp"
+},
+"tx_beam": {
+"file": "ui/tx_beam.webp"
+},
+"tx_cotton": {
+"file": "ui/tx_cotton.webp"
+},
+"tx_icons": {
+"file": "ui/tx_icons.webp"
+},
+"ui_bg": {
+"file": "ui/ui_bg.webp"
+},
+"ui_btn_main": {
+"file": "ui/ui_btn_main.webp"
+},
+"ui_btn_round": {
+"file": "ui/ui_btn_round.webp"
+},
+"ui_btn_sub": {
+"file": "ui/ui_btn_sub.webp"
+},
+"ui_card": {
+"file": "ui/ui_card.webp"
+},
+"ui_cell": {
+"file": "ui/ui_cell.webp"
+},
+"ui_cheek": {
+"file": "ui/ui_cheek.webp"
+},
+"ui_dust": {
+"file": "ui/ui_dust.webp"
+},
+"ui_hand": {
+"file": "ui/ui_hand.webp"
+},
+"ui_heavy": {
+"file": "ui/ui_heavy.webp"
+},
+"ui_ic_ad": {
+"file": "ui/ui_ic_ad.webp"
+},
+"ui_ic_book": {
+"file": "ui/ui_ic_book.webp"
+},
+"ui_ic_close": {
+"file": "ui/ui_ic_close.webp"
+},
+"ui_ic_daily": {
+"file": "ui/ui_ic_daily.webp"
+},
+"ui_ic_den": {
+"file": "ui/ui_ic_den.webp"
+},
+"ui_ic_gear": {
+"file": "ui/ui_ic_gear.webp"
+},
+"ui_ic_hat": {
+"file": "ui/ui_ic_hat.webp"
+},
+"ui_ic_home": {
+"file": "ui/ui_ic_home.webp"
+},
+"ui_ic_mess": {
+"file": "ui/ui_ic_mess.webp"
+},
+"ui_ic_next": {
+"file": "ui/ui_ic_next.webp"
+},
+"ui_ic_pause": {
+"file": "ui/ui_ic_pause.webp"
+},
+"ui_ic_retry": {
+"file": "ui/ui_ic_retry.webp"
+},
+"ui_ic_share": {
+"file": "ui/ui_ic_share.webp"
+},
+"ui_ic_shop": {
+"file": "ui/ui_ic_shop.webp"
+},
+"ui_lock": {
+"file": "ui/ui_lock.webp"
+},
+"ui_logo": {
+"file": "ui/ui_logo.webp"
+},
+"ui_map_books": {
+"file": "ui/ui_map_books.webp"
+},
+"ui_map_home": {
+"file": "ui/ui_map_home.webp"
+},
+"ui_map_kitchen": {
+"file": "ui/ui_map_kitchen.webp"
+},
+"ui_map_laundry": {
+"file": "ui/ui_map_laundry.webp"
+},
+"ui_map_movers": {
+"file": "ui/ui_map_movers.webp"
+},
+"ui_map_nursery": {
+"file": "ui/ui_map_nursery.webp"
+},
+"ui_melt": {
+"file": "ui/ui_melt.webp"
+},
+"ui_node_done": {
+"file": "ui/ui_node_done.webp"
+},
+"ui_node_now": {
+"file": "ui/ui_node_now.webp"
+},
+"ui_node_off": {
+"file": "ui/ui_node_off.webp"
+},
+"ui_pack_noads": {
+"file": "ui/ui_pack_noads.webp"
+},
+"ui_pack_pass": {
+"file": "ui/ui_pack_pass.webp"
+},
+"ui_pack_start": {
+"file": "ui/ui_pack_start.webp"
+},
+"ui_pack_style": {
+"file": "ui/ui_pack_style.webp"
+},
+"ui_pack_tools": {
+"file": "ui/ui_pack_tools.webp"
+},
+"ui_panel": {
+"file": "ui/ui_panel.webp"
+},
+"ui_pill": {
+"file": "ui/ui_pill.webp"
+},
+"ui_ribbon": {
+"file": "ui/ui_ribbon.webp"
+},
+"ui_seed": {
+"file": "ui/ui_seed.webp"
+},
+"ui_star_off": {
+"file": "ui/ui_star_off.webp"
+},
+"ui_star_on": {
+"file": "ui/ui_star_on.webp"
+},
+"ui_title_bg": {
+"file": "ui/ui_title_bg.webp"
+},
+"ui_title_bg_wide": {
+"file": "ui/ui_title_bg_wide.webp"
+},
+"ui_tool_eye": {
+"file": "ui/ui_tool_eye.webp"
+},
+"ui_tool_flip": {
+"file": "ui/ui_tool_flip.webp"
+},
+"ui_tool_keep": {
+"file": "ui/ui_tool_keep.webp"
+},
+"ui_trip": {
+"file": "ui/ui_trip.webp"
+},
+"ui_wet": {
+"file": "ui/ui_wet.webp"
+},
+"ui_zzz": {
+"file": "ui/ui_zzz.webp"
+},
+"wall_home": {
+"file": "places/wall.glb",
+"as": "wall"
+},
+"gap_home": {
+"file": "places/gap.glb",
+"as": "gap"
+},
+"wall_books": {
+"file": "places/wall.glb",
+"as": "wall"
+},
+"gap_books": {
+"file": "places/gap.glb",
+"as": "gap"
+},
+"wall_kitchen": {
+"file": "places/wall.glb",
+"as": "wall"
+},
+"gap_kitchen": {
+"file": "places/gap.glb",
+"as": "gap"
+},
+"wall_laundry": {
+"file": "places/wall.glb",
+"as": "wall"
+},
+"gap_laundry": {
+"file": "places/gap.glb",
+"as": "gap"
+},
+"wall_nursery": {
+"file": "places/wall.glb",
+"as": "wall"
+},
+"gap_nursery": {
+"file": "places/gap.glb",
+"as": "gap"
+},
+"wall_movers": {
+"file": "places/wall.glb",
+"as": "wall"
+},
+"gap_movers": {
+"file": "places/gap.glb",
+"as": "gap"
+},
+"den": {
+"file": "places/den_shell.glb",
+"as": "den_shell"
+},
+"_cells": {
+"n": 6,
+"ids": [
+"sock",
+"block",
+"ball",
+"book",
+"pillow",
+"chair",
+"sofa",
+"redbook",
+"bluebook",
+"greenbook",
+"teacup",
+"letter",
+"ice",
+"broccoli",
+"cabbage",
+"plate",
+"pan",
+"bread",
+"towel",
+"shirt",
+"blanket",
+"duck",
+"shoe",
+"bunny",
+"rattle",
+"bigbrick",
+"horse",
+"box",
+"bigbox",
+"plantpot",
+"washer",
+"fridge",
+"car"
+]
+}
+}
