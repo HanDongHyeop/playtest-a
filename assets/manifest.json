@@ -188,6 +188,9 @@
 "minitruck": {
 "file": "places/minitruck.glb"
 },
+"outer_map": {
+"file": "places/outer_map.webp"
+},
 "pad": {
 "file": "places/pad.glb"
 },
@@ -938,11 +941,20 @@
 "ui_cell": {
 "file": "ui/ui_cell.webp"
 },
+"ui_cell_off": {
+"file": "ui/ui_cell_off.webp"
+},
+"ui_cell_on": {
+"file": "ui/ui_cell_on.webp"
+},
 "ui_cheek": {
 "file": "ui/ui_cheek.webp"
 },
 "ui_dust": {
 "file": "ui/ui_dust.webp"
+},
+"ui_goal_ok": {
+"file": "ui/ui_goal_ok.webp"
 },
 "ui_hand": {
 "file": "ui/ui_hand.webp"
@@ -1064,6 +1076,12 @@
 "ui_seed": {
 "file": "ui/ui_seed.webp"
 },
+"ui_stamp": {
+"file": "ui/ui_stamp.webp"
+},
+"ui_stamp_on": {
+"file": "ui/ui_stamp_on.webp"
+},
 "ui_star_off": {
 "file": "ui/ui_star_off.webp"
 },
@@ -1075,6 +1093,12 @@
 },
 "ui_title_bg_wide": {
 "file": "ui/ui_title_bg_wide.webp"
+},
+"ui_tog_off": {
+"file": "ui/ui_tog_off.webp"
+},
+"ui_tog_on": {
+"file": "ui/ui_tog_on.webp"
 },
 "ui_tool_eye": {
 "file": "ui/ui_tool_eye.webp"
@@ -1090,6 +1114,27 @@
 },
 "ui_wet": {
 "file": "ui/ui_wet.webp"
+},
+"ui_world0": {
+"file": "ui/ui_world0.webp"
+},
+"ui_world1": {
+"file": "ui/ui_world1.webp"
+},
+"ui_world2": {
+"file": "ui/ui_world2.webp"
+},
+"ui_world3": {
+"file": "ui/ui_world3.webp"
+},
+"ui_world4": {
+"file": "ui/ui_world4.webp"
+},
+"ui_world5": {
+"file": "ui/ui_world5.webp"
+},
+"ui_world6": {
+"file": "ui/ui_world6.webp"
 },
 "ui_zzz": {
 "file": "ui/ui_zzz.webp"
