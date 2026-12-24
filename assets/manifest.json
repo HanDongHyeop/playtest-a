@@ -170,6 +170,9 @@
 "pad_in": {
 "file": "places/pad_in.glb"
 },
+"pailrack": {
+"file": "places/pailrack.glb"
+},
 "rattlebox": {
 "file": "places/rattlebox.glb"
 },
@@ -196,6 +199,9 @@
 },
 "rugspot": {
 "file": "places/rugspot.glb"
+},
+"shellnet": {
+"file": "places/shellnet.glb"
 },
 "shoerack": {
 "file": "places/shoerack.glb"
@@ -416,6 +422,12 @@
 "letter": {
 "file": "things/letter.glb"
 },
+"melon": {
+"file": "things/melon.glb"
+},
+"pail": {
+"file": "things/pail.glb"
+},
 "pan": {
 "file": "things/pan.glb"
 },
@@ -434,6 +446,9 @@
 "redbook": {
 "file": "things/redbook.glb"
 },
+"shell": {
+"file": "things/shell.glb"
+},
 "shirt": {
 "file": "things/shirt.glb"
 },
@@ -445,6 +460,9 @@
 },
 "sofa": {
 "file": "things/sofa.glb"
+},
+"starfish": {
+"file": "things/starfish.glb"
 },
 "teacup": {
 "file": "things/teacup.glb"
