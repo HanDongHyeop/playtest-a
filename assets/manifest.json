@@ -17,8 +17,17 @@
 "d_clock": {
 "file": "deco/d_clock.glb"
 },
+"d_deckchair": {
+"file": "deco/d_deckchair.glb"
+},
 "d_duckking": {
 "file": "deco/d_duckking.glb"
+},
+"d_fishbowl": {
+"file": "deco/d_fishbowl.glb"
+},
+"d_flag": {
+"file": "deco/d_flag.glb"
 },
 "d_floorlamp": {
 "file": "deco/d_floorlamp.glb"
@@ -74,8 +83,14 @@
 "d_rug": {
 "file": "deco/d_rug.glb"
 },
+"d_sandcake": {
+"file": "deco/d_sandcake.glb"
+},
 "d_shelf": {
 "file": "deco/d_shelf.glb"
+},
+"d_shelllamp": {
+"file": "deco/d_shelllamp.glb"
 },
 "d_stove": {
 "file": "deco/d_stove.glb"
@@ -161,6 +176,9 @@
 "mailbox": {
 "file": "places/mailbox.glb"
 },
+"melonbox": {
+"file": "places/melonbox.glb"
+},
 "minitruck": {
 "file": "places/minitruck.glb"
 },
@@ -178,6 +196,9 @@
 },
 "room": {
 "file": "places/room.glb"
+},
+"room_beach": {
+"file": "places/room_beach.webp"
 },
 "room_books": {
 "file": "places/room_books.webp"
@@ -212,6 +233,9 @@
 "stable": {
 "file": "places/stable.glb"
 },
+"starpool": {
+"file": "places/starpool.glb"
+},
 "teatray": {
 "file": "places/teatray.glb"
 },
@@ -244,6 +268,9 @@
 },
 "cone": {
 "file": "props/cone.glb"
+},
+"decor_beach": {
+"file": "props/decor_beach.glb"
 },
 "decor_books": {
 "file": "props/decor_books.glb"
@@ -284,11 +311,17 @@
 "lamp": {
 "file": "props/lamp.glb"
 },
+"parasol": {
+"file": "props/parasol.glb"
+},
 "plant": {
 "file": "props/plant.glb"
 },
 "readingdesk": {
 "file": "props/readingdesk.glb"
+},
+"sandcastle": {
+"file": "props/sandcastle.glb"
 },
 "slide": {
 "file": "props/slide.glb"
@@ -298,6 +331,9 @@
 },
 "stove": {
 "file": "props/stove.glb"
+},
+"surfboard": {
+"file": "props/surfboard.glb"
 },
 "tent": {
 "file": "props/tent.glb"
@@ -575,8 +611,17 @@
 "ic_d_clock": {
 "file": "ui/ic_d_clock.webp"
 },
+"ic_d_deckchair": {
+"file": "ui/ic_d_deckchair.webp"
+},
 "ic_d_duckking": {
 "file": "ui/ic_d_duckking.webp"
+},
+"ic_d_fishbowl": {
+"file": "ui/ic_d_fishbowl.webp"
+},
+"ic_d_flag": {
+"file": "ui/ic_d_flag.webp"
 },
 "ic_d_floorlamp": {
 "file": "ui/ic_d_floorlamp.webp"
@@ -632,8 +677,14 @@
 "ic_d_rug": {
 "file": "ui/ic_d_rug.webp"
 },
+"ic_d_sandcake": {
+"file": "ui/ic_d_sandcake.webp"
+},
 "ic_d_shelf": {
 "file": "ui/ic_d_shelf.webp"
+},
+"ic_d_shelllamp": {
+"file": "ui/ic_d_shelllamp.webp"
 },
 "ic_d_stove": {
 "file": "ui/ic_d_stove.webp"
@@ -707,8 +758,20 @@
 "ic_mailbox": {
 "file": "ui/ic_mailbox.webp"
 },
+"ic_melon": {
+"file": "ui/ic_melon.webp"
+},
+"ic_melonbox": {
+"file": "ui/ic_melonbox.webp"
+},
 "ic_minitruck": {
 "file": "ui/ic_minitruck.webp"
+},
+"ic_pail": {
+"file": "ui/ic_pail.webp"
+},
+"ic_pailrack": {
+"file": "ui/ic_pailrack.webp"
 },
 "ic_pan": {
 "file": "ui/ic_pan.webp"
@@ -734,6 +797,12 @@
 "ic_rugspot": {
 "file": "ui/ic_rugspot.webp"
 },
+"ic_shell": {
+"file": "ui/ic_shell.webp"
+},
+"ic_shellnet": {
+"file": "ui/ic_shellnet.webp"
+},
 "ic_shirt": {
 "file": "ui/ic_shirt.webp"
 },
@@ -754,6 +823,12 @@
 },
 "ic_stable": {
 "file": "ui/ic_stable.webp"
+},
+"ic_starfish": {
+"file": "ui/ic_starfish.webp"
+},
+"ic_starpool": {
+"file": "ui/ic_starpool.webp"
 },
 "ic_teacup": {
 "file": "ui/ic_teacup.webp"
@@ -796,6 +871,9 @@
 },
 "sign_w5": {
 "file": "ui/sign_w5.webp"
+},
+"sign_w6": {
+"file": "ui/sign_w6.webp"
 },
 "tx_beam": {
 "file": "ui/tx_beam.webp"
@@ -883,6 +961,9 @@
 },
 "ui_logo": {
 "file": "ui/ui_logo.webp"
+},
+"ui_map_beach": {
+"file": "ui/ui_map_beach.webp"
 },
 "ui_map_books": {
 "file": "ui/ui_map_books.webp"
@@ -1019,6 +1100,14 @@
 "file": "places/gap.glb",
 "as": "gap"
 },
+"wall_beach": {
+"file": "places/wall.glb",
+"as": "wall"
+},
+"gap_beach": {
+"file": "places/gap.glb",
+"as": "gap"
+},
 "den": {
 "file": "places/den_shell.glb",
 "as": "den_shell"
@@ -1058,7 +1147,11 @@
 "plantpot",
 "washer",
 "fridge",
-"car"
+"car",
+"pail",
+"shell",
+"starfish",
+"melon"
 ]
 }
 }
