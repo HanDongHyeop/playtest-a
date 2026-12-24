@@ -470,6 +470,9 @@
 "c_star": {
 "file": "ui/c_star.webp"
 },
+"front_mat": {
+"file": "ui/front_mat.webp"
+},
 "fx_kit": {
 "file": "ui/fx_kit.glb"
 },
@@ -539,6 +542,96 @@
 "ic_crib": {
 "file": "ui/ic_crib.webp"
 },
+"ic_d_boxhouse": {
+"file": "ui/ic_d_boxhouse.webp"
+},
+"ic_d_bubble": {
+"file": "ui/ic_d_bubble.webp"
+},
+"ic_d_cake": {
+"file": "ui/ic_d_cake.webp"
+},
+"ic_d_car": {
+"file": "ui/ic_d_car.webp"
+},
+"ic_d_clock": {
+"file": "ui/ic_d_clock.webp"
+},
+"ic_d_duckking": {
+"file": "ui/ic_d_duckking.webp"
+},
+"ic_d_floorlamp": {
+"file": "ui/ic_d_floorlamp.webp"
+},
+"ic_d_frame": {
+"file": "ui/ic_d_frame.webp"
+},
+"ic_d_garland": {
+"file": "ui/ic_d_garland.webp"
+},
+"ic_d_garlic": {
+"file": "ui/ic_d_garlic.webp"
+},
+"ic_d_glasses": {
+"file": "ui/ic_d_glasses.webp"
+},
+"ic_d_globe": {
+"file": "ui/ic_d_globe.webp"
+},
+"ic_d_horse": {
+"file": "ui/ic_d_horse.webp"
+},
+"ic_d_jam": {
+"file": "ui/ic_d_jam.webp"
+},
+"ic_d_map": {
+"file": "ui/ic_d_map.webp"
+},
+"ic_d_minisofa": {
+"file": "ui/ic_d_minisofa.webp"
+},
+"ic_d_mirror": {
+"file": "ui/ic_d_mirror.webp"
+},
+"ic_d_mobile": {
+"file": "ui/ic_d_mobile.webp"
+},
+"ic_d_moon": {
+"file": "ui/ic_d_moon.webp"
+},
+"ic_d_pans": {
+"file": "ui/ic_d_pans.webp"
+},
+"ic_d_pillowfort": {
+"file": "ui/ic_d_pillowfort.webp"
+},
+"ic_d_poster": {
+"file": "ui/ic_d_poster.webp"
+},
+"ic_d_radio": {
+"file": "ui/ic_d_radio.webp"
+},
+"ic_d_rug": {
+"file": "ui/ic_d_rug.webp"
+},
+"ic_d_shelf": {
+"file": "ui/ic_d_shelf.webp"
+},
+"ic_d_stove": {
+"file": "ui/ic_d_stove.webp"
+},
+"ic_d_teaset": {
+"file": "ui/ic_d_teaset.webp"
+},
+"ic_d_train": {
+"file": "ui/ic_d_train.webp"
+},
+"ic_d_trophy": {
+"file": "ui/ic_d_trophy.webp"
+},
+"ic_d_tub": {
+"file": "ui/ic_d_tub.webp"
+},
 "ic_duck": {
 "file": "ui/ic_duck.webp"
 },
@@ -553,6 +646,33 @@
 },
 "ic_greenbook": {
 "file": "ui/ic_greenbook.webp"
+},
+"ic_h_acorn": {
+"file": "ui/ic_h_acorn.webp"
+},
+"ic_h_beanie": {
+"file": "ui/ic_h_beanie.webp"
+},
+"ic_h_bow": {
+"file": "ui/ic_h_bow.webp"
+},
+"ic_h_chef": {
+"file": "ui/ic_h_chef.webp"
+},
+"ic_h_crown": {
+"file": "ui/ic_h_crown.webp"
+},
+"ic_h_helmet": {
+"file": "ui/ic_h_helmet.webp"
+},
+"ic_h_nightcap": {
+"file": "ui/ic_h_nightcap.webp"
+},
+"ic_h_shower": {
+"file": "ui/ic_h_shower.webp"
+},
+"ic_h_straw": {
+"file": "ui/ic_h_straw.webp"
 },
 "ic_horse": {
 "file": "ui/ic_horse.webp"
@@ -640,6 +760,24 @@
 },
 "ic_washer": {
 "file": "ui/ic_washer.webp"
+},
+"sign_w0": {
+"file": "ui/sign_w0.webp"
+},
+"sign_w1": {
+"file": "ui/sign_w1.webp"
+},
+"sign_w2": {
+"file": "ui/sign_w2.webp"
+},
+"sign_w3": {
+"file": "ui/sign_w3.webp"
+},
+"sign_w4": {
+"file": "ui/sign_w4.webp"
+},
+"sign_w5": {
+"file": "ui/sign_w5.webp"
 },
 "tx_beam": {
 "file": "ui/tx_beam.webp"
