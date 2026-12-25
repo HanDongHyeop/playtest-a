@@ -944,6 +944,15 @@
 "ap_moon": {
 "file": "tower/ap_moon.webp"
 },
+"ap_odd_bubble": {
+"file": "tower/ap_odd_bubble.webp"
+},
+"ap_odd_moon": {
+"file": "tower/ap_odd_moon.webp"
+},
+"ap_odd_pile": {
+"file": "tower/ap_odd_pile.webp"
+},
 "ap_roof": {
 "file": "tower/ap_roof.webp"
 },
@@ -1546,6 +1555,9 @@
 },
 "tx_beam": {
 "file": "ui/tx_beam.webp"
+},
+"tx_bubble": {
+"file": "ui/tx_bubble.webp"
 },
 "tx_cotton": {
 "file": "ui/tx_cotton.webp"
