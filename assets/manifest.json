@@ -140,6 +140,9 @@
 "h_straw": {
 "file": "hats/h_straw.glb"
 },
+"icon": {
+"file": "icon.webp"
+},
 "basket": {
 "file": "places/basket.glb"
 },
@@ -329,6 +332,72 @@
 "readingdesk": {
 "file": "props/readingdesk.glb"
 },
+"s_bag": {
+"file": "props/s_bag.glb"
+},
+"s_basket": {
+"file": "props/s_basket.glb"
+},
+"s_beachtowel": {
+"file": "props/s_beachtowel.glb"
+},
+"s_box": {
+"file": "props/s_box.glb"
+},
+"s_carpet": {
+"file": "props/s_carpet.glb"
+},
+"s_check": {
+"file": "props/s_check.glb"
+},
+"s_cooler": {
+"file": "props/s_cooler.glb"
+},
+"s_couch": {
+"file": "props/s_couch.glb"
+},
+"s_crate": {
+"file": "props/s_crate.glb"
+},
+"s_dine": {
+"file": "props/s_dine.glb"
+},
+"s_fallshelf": {
+"file": "props/s_fallshelf.glb"
+},
+"s_key": {
+"file": "props/s_key.glb"
+},
+"s_low": {
+"file": "props/s_low.glb"
+},
+"s_pallet": {
+"file": "props/s_pallet.glb"
+},
+"s_play": {
+"file": "props/s_play.glb"
+},
+"s_pouf": {
+"file": "props/s_pouf.glb"
+},
+"s_puddle": {
+"file": "props/s_puddle.glb"
+},
+"s_rug": {
+"file": "props/s_rug.glb"
+},
+"s_rugpink": {
+"file": "props/s_rugpink.glb"
+},
+"s_stand": {
+"file": "props/s_stand.glb"
+},
+"s_table": {
+"file": "props/s_table.glb"
+},
+"s_tv": {
+"file": "props/s_tv.glb"
+},
 "sandcastle": {
 "file": "props/sandcastle.glb"
 },
@@ -347,8 +416,62 @@
 "tent": {
 "file": "props/tent.glb"
 },
+"wall_beach": {
+"file": "props/wall_beach.glb"
+},
+"wall_beach_b": {
+"file": "props/wall_beach_b.glb"
+},
+"wall_books": {
+"file": "props/wall_books.glb"
+},
+"wall_books_b": {
+"file": "props/wall_books_b.glb"
+},
+"wall_home": {
+"file": "props/wall_home.glb"
+},
+"wall_home_b": {
+"file": "props/wall_home_b.glb"
+},
+"wall_home_e": {
+"file": "props/wall_home_e.glb"
+},
+"wall_kitchen": {
+"file": "props/wall_kitchen.glb"
+},
+"wall_kitchen_b": {
+"file": "props/wall_kitchen_b.glb"
+},
+"wall_laundry": {
+"file": "props/wall_laundry.glb"
+},
+"wall_laundry_b": {
+"file": "props/wall_laundry_b.glb"
+},
+"wall_movers": {
+"file": "props/wall_movers.glb"
+},
+"wall_movers_b": {
+"file": "props/wall_movers_b.glb"
+},
+"wall_nursery": {
+"file": "props/wall_nursery.glb"
+},
+"wall_nursery_b": {
+"file": "props/wall_nursery_b.glb"
+},
 "washmachine": {
 "file": "props/washmachine.glb"
+},
+"yard_bed": {
+"file": "props/yard_bed.glb"
+},
+"yard_bush": {
+"file": "props/yard_bush.glb"
+},
+"yard_pond": {
+"file": "props/yard_pond.glb"
 },
 "biggulp": {
 "file": "snd/biggulp.wav"
@@ -410,47 +533,143 @@
 "ball": {
 "file": "things/ball.glb"
 },
+"ball__1": {
+"file": "things/ball__1.glb"
+},
+"ball__2": {
+"file": "things/ball__2.glb"
+},
 "bigbox": {
 "file": "things/bigbox.glb"
+},
+"bigbox__1": {
+"file": "things/bigbox__1.glb"
+},
+"bigbox__2": {
+"file": "things/bigbox__2.glb"
 },
 "bigbrick": {
 "file": "things/bigbrick.glb"
 },
+"bigbrick__1": {
+"file": "things/bigbrick__1.glb"
+},
+"bigbrick__2": {
+"file": "things/bigbrick__2.glb"
+},
 "blanket": {
 "file": "things/blanket.glb"
+},
+"blanket__1": {
+"file": "things/blanket__1.glb"
+},
+"blanket__2": {
+"file": "things/blanket__2.glb"
 },
 "block": {
 "file": "things/block.glb"
 },
+"block__1": {
+"file": "things/block__1.glb"
+},
+"block__2": {
+"file": "things/block__2.glb"
+},
 "bluebook": {
 "file": "things/bluebook.glb"
+},
+"bluebook__1": {
+"file": "things/bluebook__1.glb"
+},
+"bluebook__2": {
+"file": "things/bluebook__2.glb"
+},
+"bluebook__open": {
+"file": "things/bluebook__open.glb"
 },
 "book": {
 "file": "things/book.glb"
 },
+"book__1": {
+"file": "things/book__1.glb"
+},
+"book__2": {
+"file": "things/book__2.glb"
+},
+"book__open": {
+"file": "things/book__open.glb"
+},
 "box": {
 "file": "things/box.glb"
+},
+"box__1": {
+"file": "things/box__1.glb"
+},
+"box__2": {
+"file": "things/box__2.glb"
 },
 "bread": {
 "file": "things/bread.glb"
 },
+"bread__1": {
+"file": "things/bread__1.glb"
+},
+"bread__2": {
+"file": "things/bread__2.glb"
+},
 "broccoli": {
 "file": "things/broccoli.glb"
+},
+"broccoli__1": {
+"file": "things/broccoli__1.glb"
+},
+"broccoli__2": {
+"file": "things/broccoli__2.glb"
 },
 "bunny": {
 "file": "things/bunny.glb"
 },
+"bunny__1": {
+"file": "things/bunny__1.glb"
+},
+"bunny__2": {
+"file": "things/bunny__2.glb"
+},
 "cabbage": {
 "file": "things/cabbage.glb"
+},
+"cabbage__1": {
+"file": "things/cabbage__1.glb"
+},
+"cabbage__2": {
+"file": "things/cabbage__2.glb"
 },
 "car": {
 "file": "things/car.glb"
 },
+"carousel": {
+"file": "things/carousel.glb"
+},
 "chair": {
 "file": "things/chair.glb"
 },
+"chair__1": {
+"file": "things/chair__1.glb"
+},
+"chair__2": {
+"file": "things/chair__2.glb"
+},
 "duck": {
 "file": "things/duck.glb"
+},
+"duck__1": {
+"file": "things/duck__1.glb"
+},
+"duck__2": {
+"file": "things/duck__2.glb"
+},
+"elephant": {
+"file": "things/elephant.glb"
 },
 "fridge": {
 "file": "things/fridge.glb"
@@ -473,6 +692,15 @@
 "greenbook": {
 "file": "things/greenbook.glb"
 },
+"greenbook__1": {
+"file": "things/greenbook__1.glb"
+},
+"greenbook__2": {
+"file": "things/greenbook__2.glb"
+},
+"greenbook__open": {
+"file": "things/greenbook__open.glb"
+},
 "gshell": {
 "file": "things/gshell.glb"
 },
@@ -485,44 +713,137 @@
 "ice": {
 "file": "things/ice.glb"
 },
+"ice__1": {
+"file": "things/ice__1.glb"
+},
+"ice__2": {
+"file": "things/ice__2.glb"
+},
+"icebox": {
+"file": "things/icebox.glb"
+},
 "letter": {
 "file": "things/letter.glb"
+},
+"letter__1": {
+"file": "things/letter__1.glb"
+},
+"letter__2": {
+"file": "things/letter__2.glb"
 },
 "melon": {
 "file": "things/melon.glb"
 },
+"melon__1": {
+"file": "things/melon__1.glb"
+},
+"melon__2": {
+"file": "things/melon__2.glb"
+},
 "pail": {
 "file": "things/pail.glb"
+},
+"pail__1": {
+"file": "things/pail__1.glb"
+},
+"pail__2": {
+"file": "things/pail__2.glb"
 },
 "pan": {
 "file": "things/pan.glb"
 },
+"pan__1": {
+"file": "things/pan__1.glb"
+},
+"pan__2": {
+"file": "things/pan__2.glb"
+},
+"piano": {
+"file": "things/piano.glb"
+},
 "pillow": {
 "file": "things/pillow.glb"
+},
+"pillow__1": {
+"file": "things/pillow__1.glb"
+},
+"pillow__2": {
+"file": "things/pillow__2.glb"
 },
 "plantpot": {
 "file": "things/plantpot.glb"
 },
+"plantpot__1": {
+"file": "things/plantpot__1.glb"
+},
+"plantpot__2": {
+"file": "things/plantpot__2.glb"
+},
 "plate": {
 "file": "things/plate.glb"
+},
+"plate__1": {
+"file": "things/plate__1.glb"
+},
+"plate__2": {
+"file": "things/plate__2.glb"
 },
 "rattle": {
 "file": "things/rattle.glb"
 },
+"rattle__1": {
+"file": "things/rattle__1.glb"
+},
+"rattle__2": {
+"file": "things/rattle__2.glb"
+},
 "redbook": {
 "file": "things/redbook.glb"
+},
+"redbook__1": {
+"file": "things/redbook__1.glb"
+},
+"redbook__2": {
+"file": "things/redbook__2.glb"
+},
+"redbook__open": {
+"file": "things/redbook__open.glb"
 },
 "shell": {
 "file": "things/shell.glb"
 },
+"shell__1": {
+"file": "things/shell__1.glb"
+},
+"shell__2": {
+"file": "things/shell__2.glb"
+},
 "shirt": {
 "file": "things/shirt.glb"
+},
+"shirt__1": {
+"file": "things/shirt__1.glb"
+},
+"shirt__2": {
+"file": "things/shirt__2.glb"
 },
 "shoe": {
 "file": "things/shoe.glb"
 },
+"shoe__1": {
+"file": "things/shoe__1.glb"
+},
+"shoe__2": {
+"file": "things/shoe__2.glb"
+},
 "sock": {
 "file": "things/sock.glb"
+},
+"sock__1": {
+"file": "things/sock__1.glb"
+},
+"sock__2": {
+"file": "things/sock__2.glb"
 },
 "sofa": {
 "file": "things/sofa.glb"
@@ -530,14 +851,323 @@
 "starfish": {
 "file": "things/starfish.glb"
 },
+"starfish__1": {
+"file": "things/starfish__1.glb"
+},
+"starfish__2": {
+"file": "things/starfish__2.glb"
+},
 "teacup": {
 "file": "things/teacup.glb"
+},
+"teacup__1": {
+"file": "things/teacup__1.glb"
+},
+"teacup__2": {
+"file": "things/teacup__2.glb"
 },
 "towel": {
 "file": "things/towel.glb"
 },
+"towel__1": {
+"file": "things/towel__1.glb"
+},
+"towel__2": {
+"file": "things/towel__2.glb"
+},
+"tub": {
+"file": "things/tub.glb"
+},
 "washer": {
 "file": "things/washer.glb"
+},
+"washer__1": {
+"file": "things/washer__1.glb"
+},
+"windkey": {
+"file": "things/windkey.glb"
+},
+"ap_bag1": {
+"file": "tower/ap_bag1.webp"
+},
+"ap_bag2": {
+"file": "tower/ap_bag2.webp"
+},
+"ap_bag3": {
+"file": "tower/ap_bag3.webp"
+},
+"ap_bg": {
+"file": "tower/ap_bg.webp"
+},
+"ap_card1": {
+"file": "tower/ap_card1.webp"
+},
+"ap_card2": {
+"file": "tower/ap_card2.webp"
+},
+"ap_card3": {
+"file": "tower/ap_card3.webp"
+},
+"ap_door_l": {
+"file": "tower/ap_door_l.webp"
+},
+"ap_door_r": {
+"file": "tower/ap_door_r.webp"
+},
+"ap_empty": {
+"file": "tower/ap_empty.webp"
+},
+"ap_floor0": {
+"file": "tower/ap_floor0.webp"
+},
+"ap_floor1": {
+"file": "tower/ap_floor1.webp"
+},
+"ap_floor2": {
+"file": "tower/ap_floor2.webp"
+},
+"ap_floor3": {
+"file": "tower/ap_floor3.webp"
+},
+"ap_floor4": {
+"file": "tower/ap_floor4.webp"
+},
+"ap_floor5": {
+"file": "tower/ap_floor5.webp"
+},
+"ap_floor6": {
+"file": "tower/ap_floor6.webp"
+},
+"ap_ground": {
+"file": "tower/ap_ground.webp"
+},
+"ap_moon": {
+"file": "tower/ap_moon.webp"
+},
+"ap_roof": {
+"file": "tower/ap_roof.webp"
+},
+"ap_sun": {
+"file": "tower/ap_sun.webp"
+},
+"cd_cap": {
+"file": "tower/cd_cap.webp"
+},
+"cd_chew": {
+"file": "tower/cd_chew.webp"
+},
+"cd_echo": {
+"file": "tower/cd_echo.webp"
+},
+"cd_feet": {
+"file": "tower/cd_feet.webp"
+},
+"cd_glow": {
+"file": "tower/cd_glow.webp"
+},
+"cd_helper": {
+"file": "tower/cd_helper.webp"
+},
+"cd_hue": {
+"file": "tower/cd_hue.webp"
+},
+"cd_king": {
+"file": "tower/cd_king.webp"
+},
+"cd_luck": {
+"file": "tower/cd_luck.webp"
+},
+"cd_maw": {
+"file": "tower/cd_maw.webp"
+},
+"cd_nose": {
+"file": "tower/cd_nose.webp"
+},
+"cd_picky": {
+"file": "tower/cd_picky.webp"
+},
+"cd_pocket": {
+"file": "tower/cd_pocket.webp"
+},
+"cd_pop": {
+"file": "tower/cd_pop.webp"
+},
+"cd_pre": {
+"file": "tower/cd_pre.webp"
+},
+"cd_pull": {
+"file": "tower/cd_pull.webp"
+},
+"cd_roll": {
+"file": "tower/cd_roll.webp"
+},
+"cd_skip": {
+"file": "tower/cd_skip.webp"
+},
+"cd_sneeze": {
+"file": "tower/cd_sneeze.webp"
+},
+"cd_sun": {
+"file": "tower/cd_sun.webp"
+},
+"cd_thick": {
+"file": "tower/cd_thick.webp"
+},
+"cd_thrift": {
+"file": "tower/cd_thrift.webp"
+},
+"cd_two": {
+"file": "tower/cd_two.webp"
+},
+"rs_bear": {
+"file": "tower/rs_bear.webp"
+},
+"rs_bear_2": {
+"file": "tower/rs_bear_2.webp"
+},
+"rs_cat": {
+"file": "tower/rs_cat.webp"
+},
+"rs_cat_2": {
+"file": "tower/rs_cat_2.webp"
+},
+"rs_duck": {
+"file": "tower/rs_duck.webp"
+},
+"rs_duck_2": {
+"file": "tower/rs_duck_2.webp"
+},
+"rs_fox": {
+"file": "tower/rs_fox.webp"
+},
+"rs_fox_2": {
+"file": "tower/rs_fox_2.webp"
+},
+"rs_goat": {
+"file": "tower/rs_goat.webp"
+},
+"rs_goat_2": {
+"file": "tower/rs_goat_2.webp"
+},
+"rs_mole": {
+"file": "tower/rs_mole.webp"
+},
+"rs_mole_2": {
+"file": "tower/rs_mole_2.webp"
+},
+"rs_otter": {
+"file": "tower/rs_otter.webp"
+},
+"rs_otter_2": {
+"file": "tower/rs_otter_2.webp"
+},
+"rs_owl": {
+"file": "tower/rs_owl.webp"
+},
+"rs_owl_2": {
+"file": "tower/rs_owl_2.webp"
+},
+"rs_pig": {
+"file": "tower/rs_pig.webp"
+},
+"rs_pig_2": {
+"file": "tower/rs_pig_2.webp"
+},
+"rs_rabbit": {
+"file": "tower/rs_rabbit.webp"
+},
+"rs_rabbit_2": {
+"file": "tower/rs_rabbit_2.webp"
+},
+"rs_sheep": {
+"file": "tower/rs_sheep.webp"
+},
+"rs_sheep_2": {
+"file": "tower/rs_sheep_2.webp"
+},
+"rs_turtle": {
+"file": "tower/rs_turtle.webp"
+},
+"rs_turtle_2": {
+"file": "tower/rs_turtle_2.webp"
+},
+"tr_1_0": {
+"file": "tower/tr_1_0.webp"
+},
+"tr_1_1": {
+"file": "tower/tr_1_1.webp"
+},
+"tr_1_2": {
+"file": "tower/tr_1_2.webp"
+},
+"tr_2_0": {
+"file": "tower/tr_2_0.webp"
+},
+"tr_2_1": {
+"file": "tower/tr_2_1.webp"
+},
+"tr_2_2": {
+"file": "tower/tr_2_2.webp"
+},
+"tr_3_0": {
+"file": "tower/tr_3_0.webp"
+},
+"tr_3_1": {
+"file": "tower/tr_3_1.webp"
+},
+"tr_3_2": {
+"file": "tower/tr_3_2.webp"
+},
+"tr_4_0": {
+"file": "tower/tr_4_0.webp"
+},
+"tr_4_1": {
+"file": "tower/tr_4_1.webp"
+},
+"tr_4_2": {
+"file": "tower/tr_4_2.webp"
+},
+"tr_5_0": {
+"file": "tower/tr_5_0.webp"
+},
+"tr_5_1": {
+"file": "tower/tr_5_1.webp"
+},
+"tr_5_2": {
+"file": "tower/tr_5_2.webp"
+},
+"tr_6_0": {
+"file": "tower/tr_6_0.webp"
+},
+"tr_6_1": {
+"file": "tower/tr_6_1.webp"
+},
+"tr_6_2": {
+"file": "tower/tr_6_2.webp"
+},
+"tr_7_0": {
+"file": "tower/tr_7_0.webp"
+},
+"tr_7_1": {
+"file": "tower/tr_7_1.webp"
+},
+"tr_7_2": {
+"file": "tower/tr_7_2.webp"
+},
+"ui_ic_lunch": {
+"file": "tower/ui_ic_lunch.webp"
+},
+"ui_ic_reroll": {
+"file": "tower/ui_ic_reroll.webp"
+},
+"ui_ic_tower": {
+"file": "tower/ui_ic_tower.webp"
+},
+"ui_ic_train": {
+"file": "tower/ui_ic_train.webp"
+},
+"ui_ic_trez": {
+"file": "tower/ui_ic_trez.webp"
 },
 "c_check": {
 "file": "ui/c_check.webp"
@@ -923,6 +1553,12 @@
 "tx_icons": {
 "file": "ui/tx_icons.webp"
 },
+"tx_lamp": {
+"file": "ui/tx_lamp.webp"
+},
+"tx_sun": {
+"file": "ui/tx_sun.webp"
+},
 "ui_bg": {
 "file": "ui/ui_bg.webp"
 },
@@ -1163,57 +1799,29 @@
 "ui_zzz": {
 "file": "ui/ui_zzz.webp"
 },
-"wall_home": {
-"file": "places/wall.glb",
-"as": "wall"
-},
 "gap_home": {
 "file": "places/gap.glb",
 "as": "gap"
-},
-"wall_books": {
-"file": "places/wall.glb",
-"as": "wall"
 },
 "gap_books": {
 "file": "places/gap.glb",
 "as": "gap"
 },
-"wall_kitchen": {
-"file": "places/wall.glb",
-"as": "wall"
-},
 "gap_kitchen": {
 "file": "places/gap.glb",
 "as": "gap"
-},
-"wall_laundry": {
-"file": "places/wall.glb",
-"as": "wall"
 },
 "gap_laundry": {
 "file": "places/gap.glb",
 "as": "gap"
 },
-"wall_nursery": {
-"file": "places/wall.glb",
-"as": "wall"
-},
 "gap_nursery": {
 "file": "places/gap.glb",
 "as": "gap"
 },
-"wall_movers": {
-"file": "places/wall.glb",
-"as": "wall"
-},
 "gap_movers": {
 "file": "places/gap.glb",
 "as": "gap"
-},
-"wall_beach": {
-"file": "places/wall.glb",
-"as": "wall"
 },
 "gap_beach": {
 "file": "places/gap.glb",
